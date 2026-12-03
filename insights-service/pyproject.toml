@@ -1,0 +1,5 @@
+[project]
+name = "kirana-insights"
+version = "1.0.0"
+requires-python = ">=3.8"
+description = "Kirana Copilot stock forecasting service powered by Graftcode Gateway"

@@ -1,0 +1,12 @@
+{
+  "name": "kirana-ledger-service",
+  "version": "1.0.0",
+  "description": "Kirana Copilot Ledger Service powered by Graftcode Gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "gg ./package.json"
+  },
+  "dependencies": {
+    "@graft/pypi-kirana-insights": "^1.0.0"
+  }
+}
